@@ -15,3 +15,4 @@ NKE
 AXP
 AMD
 STX
+RH
